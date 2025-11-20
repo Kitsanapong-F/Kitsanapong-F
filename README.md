@@ -7,7 +7,7 @@
 ###  :Mynickname=Frame
 ###  :I’m currently learning📖🌱
 ####   -Basic C language
-####   -Basic Python language 
+####   -Basic Java language 
 ###  :DM Kitsanapong.chaisu@live.rmutl.ac.th
 
 

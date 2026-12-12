@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Welcome to My Profile — Kitsanapong (Frame) Red Pixel Art Banner" width="100%">
+  <img src="./assets/banner.svg" alt="Welcome to My Profile — Kitsanapong (Frame) Autumn Red Pixel Art Banner with Falling Ginkgo Leaves" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="Red Pixel Divider" width="100%">
+  <img src="./assets/divider.svg" alt="Autumn Red Pixel Divider with Ginkgo Leaves" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/player-card.svg" alt="Player Status — Kitsanapong (Frame) | Pixel Red #FF0000 RGB(255, 0, 0)" width="100%">
+  <img src="./assets/player-card.svg" alt="Player Status — Kitsanapong (Frame) | Autumn Red #FF0000 RGB(255, 0, 0)" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="Red Pixel Divider" width="100%">
+  <img src="./assets/divider.svg" alt="Autumn Red Pixel Divider with Ginkgo Leaves" width="100%">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="Red Pixel Divider" width="100%">
+  <img src="./assets/divider.svg" alt="Autumn Red Pixel Divider with Ginkgo Leaves" width="100%">
 </p>
 
 <p align="center">
@@ -45,5 +45,5 @@
 <br>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="Thanks for Visiting — Pixel Red #FF0000 RGB(255, 0, 0)" width="100%">
+  <img src="./assets/footer.svg" alt="Thanks for Visiting — Autumn Pixel Red #FF0000 RGB(255, 0, 0) with Falling Ginkgo Leaves" width="100%">
 </p>

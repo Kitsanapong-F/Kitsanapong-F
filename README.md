@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Welcome to My Profile — Kitsanapong (Frame) Autumn Red Pixel Art Banner with Falling Ginkgo Leaves" width="100%">
+  <img src="./assets/banner.svg" alt="Welcome to My Profile — Kitsanapong (Frame) Autumn Red Pixel Art Banner with Falling Ginkgo Leaves and 2 Walking Cats" width="100%">
 </p>
 
 <p align="center">
